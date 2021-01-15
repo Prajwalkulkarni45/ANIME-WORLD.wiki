@@ -10,4 +10,10 @@ _most famous animes are_
 
 # 2  BERSERK
 
+![Berserk](https://github.com/Prajwalkulkarni45/ANIME-WORLD/blob/main/berserk.jpeg?raw=true)
+
+#  DRAGONS DOGMA
+
+
+
 
