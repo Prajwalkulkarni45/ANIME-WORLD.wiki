@@ -11,6 +11,6 @@ _most famous animes are_
 |serial no.| Anime name| Ratings|
 |----------|-----------|--------|
 |1|Zatchbell|9.5/10|
-|2|IDATEN JUMP|9.8/10|
-|3|Dino thunder|8.9/10|
+|2|Idaten Jump|9.8/10|
+|3|Dino Thunder|8.9/10|
 
